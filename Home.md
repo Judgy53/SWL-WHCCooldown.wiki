@@ -1,1 +1,1 @@
-Welcome to the SWL-WHCCooldown wiki!
+Update from 1.0 : https://github.com/Judgy53/SWL-WHCCooldown/wiki/Update-from-1.0
